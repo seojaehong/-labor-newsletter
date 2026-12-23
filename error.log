@@ -18,274 +18,228 @@ See README for more details:
 https://github.com/google-gemini/deprecated-generative-ai-python/blob/main/README.md
 
   import google.generativeai as genai
-[0.6초] ✓ google.generativeai 로드 성공
-[0.6초] Gemini API 설정 완료, 연결 테스트 시도...
-E1222 02:58:52.643788    2170 plugin_credentials.cc:79] validate_metadata_from_plugin: INTERNAL:Illegal header value
-E1222 02:58:52.643851    2170 plugin_credentials.cc:82] Plugin added invalid metadata value.
-E1222 02:58:52.696164    2168 plugin_credentials.cc:79] validate_metadata_from_plugin: INTERNAL:Illegal header value
-E1222 02:58:52.696201    2168 plugin_credentials.cc:82] Plugin added invalid metadata value.
-E1222 02:58:52.854068    2168 plugin_credentials.cc:79] validate_metadata_from_plugin: INTERNAL:Illegal header value
-E1222 02:58:52.854103    2168 plugin_credentials.cc:82] Plugin added invalid metadata value.
-E1222 02:58:54.486741    2168 plugin_credentials.cc:79] validate_metadata_from_plugin: INTERNAL:Illegal header value
-E1222 02:58:54.486799    2168 plugin_credentials.cc:82] Plugin added invalid metadata value.
-E1222 02:58:54.546311    2168 plugin_credentials.cc:79] validate_metadata_from_plugin: INTERNAL:Illegal header value
-E1222 02:58:54.546352    2168 plugin_credentials.cc:82] Plugin added invalid metadata value.
-E1222 02:58:57.030434    2168 plugin_credentials.cc:79] validate_metadata_from_plugin: INTERNAL:Illegal header value
-E1222 02:58:57.030474    2168 plugin_credentials.cc:82] Plugin added invalid metadata value.
-E1222 02:58:57.390401    2168 plugin_credentials.cc:79] validate_metadata_from_plugin: INTERNAL:Illegal header value
-E1222 02:58:57.390439    2168 plugin_credentials.cc:82] Plugin added invalid metadata value.
-E1222 02:58:58.894701    2168 plugin_credentials.cc:79] validate_metadata_from_plugin: INTERNAL:Illegal header value
-E1222 02:58:58.894743    2168 plugin_credentials.cc:82] Plugin added invalid metadata value.
-E1222 02:59:03.825043    2168 plugin_credentials.cc:79] validate_metadata_from_plugin: INTERNAL:Illegal header value
-E1222 02:59:03.825084    2168 plugin_credentials.cc:82] Plugin added invalid metadata value.
-E1222 02:59:07.146590    2168 plugin_credentials.cc:79] validate_metadata_from_plugin: INTERNAL:Illegal header value
-E1222 02:59:07.146632    2168 plugin_credentials.cc:82] Plugin added invalid metadata value.
-E1222 02:59:10.497355    2168 plugin_credentials.cc:79] validate_metadata_from_plugin: INTERNAL:Illegal header value
-E1222 02:59:10.497393    2168 plugin_credentials.cc:82] Plugin added invalid metadata value.
-E1222 02:59:13.865786    2168 plugin_credentials.cc:79] validate_metadata_from_plugin: INTERNAL:Illegal header value
-E1222 02:59:13.865824    2168 plugin_credentials.cc:82] Plugin added invalid metadata value.
-E1222 02:59:16.361711    2168 plugin_credentials.cc:79] validate_metadata_from_plugin: INTERNAL:Illegal header value
-E1222 02:59:16.361753    2168 plugin_credentials.cc:82] Plugin added invalid metadata value.
-E1222 02:59:25.982434    2168 plugin_credentials.cc:79] validate_metadata_from_plugin: INTERNAL:Illegal header value
-E1222 02:59:25.982491    2168 plugin_credentials.cc:82] Plugin added invalid metadata value.
-E1222 02:59:31.638607    2168 plugin_credentials.cc:79] validate_metadata_from_plugin: INTERNAL:Illegal header value
-E1222 02:59:31.638650    2168 plugin_credentials.cc:82] Plugin added invalid metadata value.
-E1222 02:59:33.905966    2168 plugin_credentials.cc:79] validate_metadata_from_plugin: INTERNAL:Illegal header value
-E1222 02:59:33.906007    2168 plugin_credentials.cc:82] Plugin added invalid metadata value.
-E1222 02:59:42.649375    2168 plugin_credentials.cc:79] validate_metadata_from_plugin: INTERNAL:Illegal header value
-E1222 02:59:42.649418    2168 plugin_credentials.cc:82] Plugin added invalid metadata value.
-E1222 02:59:51.971967    2168 plugin_credentials.cc:79] validate_metadata_from_plugin: INTERNAL:Illegal header value
-E1222 02:59:51.972016    2168 plugin_credentials.cc:82] Plugin added invalid metadata value.
-E1222 03:00:01.471785    2168 plugin_credentials.cc:79] validate_metadata_from_plugin: INTERNAL:Illegal header value
-E1222 03:00:01.471829    2168 plugin_credentials.cc:82] Plugin added invalid metadata value.
-E1222 03:00:06.578498    2168 plugin_credentials.cc:79] validate_metadata_from_plugin: INTERNAL:Illegal header value
-E1222 03:00:06.578537    2168 plugin_credentials.cc:82] Plugin added invalid metadata value.
-E1222 03:00:07.365479    2168 plugin_credentials.cc:79] validate_metadata_from_plugin: INTERNAL:Illegal header value
-E1222 03:00:07.365518    2168 plugin_credentials.cc:82] Plugin added invalid metadata value.
-E1222 03:00:17.188777    2168 plugin_credentials.cc:79] validate_metadata_from_plugin: INTERNAL:Illegal header value
-E1222 03:00:17.188821    2168 plugin_credentials.cc:82] Plugin added invalid metadata value.
-E1222 03:00:19.578482    2168 plugin_credentials.cc:79] validate_metadata_from_plugin: INTERNAL:Illegal header value
-E1222 03:00:19.578523    2168 plugin_credentials.cc:82] Plugin added invalid metadata value.
-E1222 03:00:22.775512    2168 plugin_credentials.cc:79] validate_metadata_from_plugin: INTERNAL:Illegal header value
-E1222 03:00:22.775554    2168 plugin_credentials.cc:82] Plugin added invalid metadata value.
-E1222 03:00:30.398801    2168 plugin_credentials.cc:79] validate_metadata_from_plugin: INTERNAL:Illegal header value
-E1222 03:00:30.398839    2168 plugin_credentials.cc:82] Plugin added invalid metadata value.
-E1222 03:00:36.876603    2168 plugin_credentials.cc:79] validate_metadata_from_plugin: INTERNAL:Illegal header value
-E1222 03:00:36.876646    2168 plugin_credentials.cc:82] Plugin added invalid metadata value.
-E1222 03:00:46.261293    2168 plugin_credentials.cc:79] validate_metadata_from_plugin: INTERNAL:Illegal header value
-E1222 03:00:46.261341    2168 plugin_credentials.cc:82] Plugin added invalid metadata value.
-E1222 03:00:46.949498    2168 plugin_credentials.cc:79] validate_metadata_from_plugin: INTERNAL:Illegal header value
-E1222 03:00:46.949538    2168 plugin_credentials.cc:82] Plugin added invalid metadata value.
-E1222 03:00:53.259861    2168 plugin_credentials.cc:79] validate_metadata_from_plugin: INTERNAL:Illegal header value
-E1222 03:00:53.259907    2168 plugin_credentials.cc:82] Plugin added invalid metadata value.
-E1222 03:01:02.470039    2168 plugin_credentials.cc:79] validate_metadata_from_plugin: INTERNAL:Illegal header value
-E1222 03:01:02.470079    2168 plugin_credentials.cc:82] Plugin added invalid metadata value.
-E1222 03:01:05.057376    2168 plugin_credentials.cc:79] validate_metadata_from_plugin: INTERNAL:Illegal header value
-E1222 03:01:05.057417    2168 plugin_credentials.cc:82] Plugin added invalid metadata value.
-E1222 03:01:10.101326    2168 plugin_credentials.cc:79] validate_metadata_from_plugin: INTERNAL:Illegal header value
-E1222 03:01:10.101367    2168 plugin_credentials.cc:82] Plugin added invalid metadata value.
-E1222 03:01:17.862901    2168 plugin_credentials.cc:79] validate_metadata_from_plugin: INTERNAL:Illegal header value
-E1222 03:01:17.862942    2168 plugin_credentials.cc:82] Plugin added invalid metadata value.
-E1222 03:01:24.673201    2168 plugin_credentials.cc:79] validate_metadata_from_plugin: INTERNAL:Illegal header value
-E1222 03:01:24.673243    2168 plugin_credentials.cc:82] Plugin added invalid metadata value.
-E1222 03:01:34.208115    2168 plugin_credentials.cc:79] validate_metadata_from_plugin: INTERNAL:Illegal header value
-E1222 03:01:34.208156    2168 plugin_credentials.cc:82] Plugin added invalid metadata value.
-E1222 03:01:40.516987    2168 plugin_credentials.cc:79] validate_metadata_from_plugin: INTERNAL:Illegal header value
-E1222 03:01:40.517029    2168 plugin_credentials.cc:82] Plugin added invalid metadata value.
-E1222 03:01:46.629829    2168 plugin_credentials.cc:79] validate_metadata_from_plugin: INTERNAL:Illegal header value
-E1222 03:01:46.629869    2168 plugin_credentials.cc:82] Plugin added invalid metadata value.
-E1222 03:01:47.137958    2168 plugin_credentials.cc:79] validate_metadata_from_plugin: INTERNAL:Illegal header value
-E1222 03:01:47.137998    2168 plugin_credentials.cc:82] Plugin added invalid metadata value.
-E1222 03:01:48.377346    2168 plugin_credentials.cc:79] validate_metadata_from_plugin: INTERNAL:Illegal header value
-E1222 03:01:48.377387    2168 plugin_credentials.cc:82] Plugin added invalid metadata value.
-E1222 03:01:58.209608    2168 plugin_credentials.cc:79] validate_metadata_from_plugin: INTERNAL:Illegal header value
-E1222 03:01:58.209650    2168 plugin_credentials.cc:82] Plugin added invalid metadata value.
-E1222 03:02:04.671956    2168 plugin_credentials.cc:79] validate_metadata_from_plugin: INTERNAL:Illegal header value
-E1222 03:02:04.671998    2168 plugin_credentials.cc:82] Plugin added invalid metadata value.
-E1222 03:02:14.461611    2168 plugin_credentials.cc:79] validate_metadata_from_plugin: INTERNAL:Illegal header value
-E1222 03:02:14.461652    2168 plugin_credentials.cc:82] Plugin added invalid metadata value.
-E1222 03:02:17.889905    2168 plugin_credentials.cc:79] validate_metadata_from_plugin: INTERNAL:Illegal header value
-E1222 03:02:17.889950    2168 plugin_credentials.cc:82] Plugin added invalid metadata value.
-E1222 03:02:26.485257    2168 plugin_credentials.cc:79] validate_metadata_from_plugin: INTERNAL:Illegal header value
-E1222 03:02:26.485300    2168 plugin_credentials.cc:82] Plugin added invalid metadata value.
-E1222 03:02:27.981169    2168 plugin_credentials.cc:79] validate_metadata_from_plugin: INTERNAL:Illegal header value
-E1222 03:02:27.981216    2168 plugin_credentials.cc:82] Plugin added invalid metadata value.
-E1222 03:02:30.660751    2168 plugin_credentials.cc:79] validate_metadata_from_plugin: INTERNAL:Illegal header value
-E1222 03:02:30.660804    2168 plugin_credentials.cc:82] Plugin added invalid metadata value.
-E1222 03:02:39.409283    2168 plugin_credentials.cc:79] validate_metadata_from_plugin: INTERNAL:Illegal header value
-E1222 03:02:39.409327    2168 plugin_credentials.cc:82] Plugin added invalid metadata value.
-E1222 03:02:46.998897    2168 plugin_credentials.cc:79] validate_metadata_from_plugin: INTERNAL:Illegal header value
-E1222 03:02:46.998994    2168 plugin_credentials.cc:82] Plugin added invalid metadata value.
-E1222 03:02:52.590594    2168 plugin_credentials.cc:79] validate_metadata_from_plugin: INTERNAL:Illegal header value
-E1222 03:02:52.590635    2168 plugin_credentials.cc:82] Plugin added invalid metadata value.
-E1222 03:03:00.909470    2171 plugin_credentials.cc:79] validate_metadata_from_plugin: INTERNAL:Illegal header value
-E1222 03:03:00.909522    2171 plugin_credentials.cc:82] Plugin added invalid metadata value.
-E1222 03:03:03.702514    2168 plugin_credentials.cc:79] validate_metadata_from_plugin: INTERNAL:Illegal header value
-E1222 03:03:03.702545    2168 plugin_credentials.cc:82] Plugin added invalid metadata value.
-E1222 03:03:04.986851    2168 plugin_credentials.cc:79] validate_metadata_from_plugin: INTERNAL:Illegal header value
-E1222 03:03:04.986879    2168 plugin_credentials.cc:82] Plugin added invalid metadata value.
-E1222 03:03:13.129995    2168 plugin_credentials.cc:79] validate_metadata_from_plugin: INTERNAL:Illegal header value
-E1222 03:03:13.130034    2168 plugin_credentials.cc:82] Plugin added invalid metadata value.
-E1222 03:03:17.579527    2168 plugin_credentials.cc:79] validate_metadata_from_plugin: INTERNAL:Illegal header value
-E1222 03:03:17.579562    2168 plugin_credentials.cc:82] Plugin added invalid metadata value.
-E1222 03:03:17.749314    2168 plugin_credentials.cc:79] validate_metadata_from_plugin: INTERNAL:Illegal header value
-E1222 03:03:17.749327    2168 plugin_credentials.cc:82] Plugin added invalid metadata value.
-E1222 03:03:21.871005    2168 plugin_credentials.cc:79] validate_metadata_from_plugin: INTERNAL:Illegal header value
-E1222 03:03:21.871037    2168 plugin_credentials.cc:82] Plugin added invalid metadata value.
-E1222 03:03:31.165829    2168 plugin_credentials.cc:79] validate_metadata_from_plugin: INTERNAL:Illegal header value
-E1222 03:03:31.165871    2168 plugin_credentials.cc:82] Plugin added invalid metadata value.
-E1222 03:03:36.419636    2168 plugin_credentials.cc:79] validate_metadata_from_plugin: INTERNAL:Illegal header value
-E1222 03:03:36.419663    2168 plugin_credentials.cc:82] Plugin added invalid metadata value.
-E1222 03:03:36.698436    2168 plugin_credentials.cc:79] validate_metadata_from_plugin: INTERNAL:Illegal header value
-E1222 03:03:36.698475    2168 plugin_credentials.cc:82] Plugin added invalid metadata value.
-E1222 03:03:37.958168    2168 plugin_credentials.cc:79] validate_metadata_from_plugin: INTERNAL:Illegal header value
-E1222 03:03:37.958207    2168 plugin_credentials.cc:82] Plugin added invalid metadata value.
-E1222 03:03:40.270789    2168 plugin_credentials.cc:79] validate_metadata_from_plugin: INTERNAL:Illegal header value
-E1222 03:03:40.270826    2168 plugin_credentials.cc:82] Plugin added invalid metadata value.
-E1222 03:03:49.655290    2168 plugin_credentials.cc:79] validate_metadata_from_plugin: INTERNAL:Illegal header value
-E1222 03:03:49.655329    2168 plugin_credentials.cc:82] Plugin added invalid metadata value.
-E1222 03:03:54.599852    2168 plugin_credentials.cc:79] validate_metadata_from_plugin: INTERNAL:Illegal header value
-E1222 03:03:54.599894    2168 plugin_credentials.cc:82] Plugin added invalid metadata value.
-E1222 03:04:01.251272    2168 plugin_credentials.cc:79] validate_metadata_from_plugin: INTERNAL:Illegal header value
-E1222 03:04:01.251312    2168 plugin_credentials.cc:82] Plugin added invalid metadata value.
-E1222 03:04:01.254776    2168 plugin_credentials.cc:79] validate_metadata_from_plugin: INTERNAL:Illegal header value
-E1222 03:04:01.254787    2168 plugin_credentials.cc:82] Plugin added invalid metadata value.
-E1222 03:04:05.278447    2168 plugin_credentials.cc:79] validate_metadata_from_plugin: INTERNAL:Illegal header value
-E1222 03:04:05.278485    2168 plugin_credentials.cc:82] Plugin added invalid metadata value.
-E1222 03:04:12.298042    2168 plugin_credentials.cc:79] validate_metadata_from_plugin: INTERNAL:Illegal header value
-E1222 03:04:12.298082    2168 plugin_credentials.cc:82] Plugin added invalid metadata value.
-E1222 03:04:14.842050    2168 plugin_credentials.cc:79] validate_metadata_from_plugin: INTERNAL:Illegal header value
-E1222 03:04:14.842096    2168 plugin_credentials.cc:82] Plugin added invalid metadata value.
-E1222 03:04:16.348547    2168 plugin_credentials.cc:79] validate_metadata_from_plugin: INTERNAL:Illegal header value
-E1222 03:04:16.348588    2168 plugin_credentials.cc:82] Plugin added invalid metadata value.
-E1222 03:04:17.944909    2168 plugin_credentials.cc:79] validate_metadata_from_plugin: INTERNAL:Illegal header value
-E1222 03:04:17.944938    2168 plugin_credentials.cc:82] Plugin added invalid metadata value.
-E1222 03:04:24.472858    2168 plugin_credentials.cc:79] validate_metadata_from_plugin: INTERNAL:Illegal header value
-E1222 03:04:24.472901    2168 plugin_credentials.cc:82] Plugin added invalid metadata value.
-E1222 03:04:28.044483    2168 plugin_credentials.cc:79] validate_metadata_from_plugin: INTERNAL:Illegal header value
-E1222 03:04:28.044520    2168 plugin_credentials.cc:82] Plugin added invalid metadata value.
-E1222 03:04:31.201525    2168 plugin_credentials.cc:79] validate_metadata_from_plugin: INTERNAL:Illegal header value
-E1222 03:04:31.201563    2168 plugin_credentials.cc:82] Plugin added invalid metadata value.
-E1222 03:04:35.250680    2168 plugin_credentials.cc:79] validate_metadata_from_plugin: INTERNAL:Illegal header value
-E1222 03:04:35.250719    2168 plugin_credentials.cc:82] Plugin added invalid metadata value.
-E1222 03:04:42.562551    2168 plugin_credentials.cc:79] validate_metadata_from_plugin: INTERNAL:Illegal header value
-E1222 03:04:42.562589    2168 plugin_credentials.cc:82] Plugin added invalid metadata value.
-E1222 03:04:42.691230    2168 plugin_credentials.cc:79] validate_metadata_from_plugin: INTERNAL:Illegal header value
-E1222 03:04:42.691259    2168 plugin_credentials.cc:82] Plugin added invalid metadata value.
-E1222 03:04:50.860974    2168 plugin_credentials.cc:79] validate_metadata_from_plugin: INTERNAL:Illegal header value
-E1222 03:04:50.861001    2168 plugin_credentials.cc:82] Plugin added invalid metadata value.
-E1222 03:04:56.557529    2168 plugin_credentials.cc:79] validate_metadata_from_plugin: INTERNAL:Illegal header value
-E1222 03:04:56.557565    2168 plugin_credentials.cc:82] Plugin added invalid metadata value.
-E1222 03:05:05.091956    2168 plugin_credentials.cc:79] validate_metadata_from_plugin: INTERNAL:Illegal header value
-E1222 03:05:05.091994    2168 plugin_credentials.cc:82] Plugin added invalid metadata value.
-E1222 03:05:13.923091    2168 plugin_credentials.cc:79] validate_metadata_from_plugin: INTERNAL:Illegal header value
-E1222 03:05:13.923130    2168 plugin_credentials.cc:82] Plugin added invalid metadata value.
-E1222 03:05:17.649399    2168 plugin_credentials.cc:79] validate_metadata_from_plugin: INTERNAL:Illegal header value
-E1222 03:05:17.649437    2168 plugin_credentials.cc:82] Plugin added invalid metadata value.
-E1222 03:05:22.167261    2168 plugin_credentials.cc:79] validate_metadata_from_plugin: INTERNAL:Illegal header value
-E1222 03:05:22.167305    2168 plugin_credentials.cc:82] Plugin added invalid metadata value.
-E1222 03:05:31.083295    2168 plugin_credentials.cc:79] validate_metadata_from_plugin: INTERNAL:Illegal header value
-E1222 03:05:31.083330    2168 plugin_credentials.cc:82] Plugin added invalid metadata value.
-E1222 03:05:38.229443    2168 plugin_credentials.cc:79] validate_metadata_from_plugin: INTERNAL:Illegal header value
-E1222 03:05:38.229483    2168 plugin_credentials.cc:82] Plugin added invalid metadata value.
-E1222 03:05:39.739511    2168 plugin_credentials.cc:79] validate_metadata_from_plugin: INTERNAL:Illegal header value
-E1222 03:05:39.739549    2168 plugin_credentials.cc:82] Plugin added invalid metadata value.
-E1222 03:05:42.244451    2168 plugin_credentials.cc:79] validate_metadata_from_plugin: INTERNAL:Illegal header value
-E1222 03:05:42.244478    2168 plugin_credentials.cc:82] Plugin added invalid metadata value.
-E1222 03:05:45.413298    2168 plugin_credentials.cc:79] validate_metadata_from_plugin: INTERNAL:Illegal header value
-E1222 03:05:45.413338    2168 plugin_credentials.cc:82] Plugin added invalid metadata value.
-E1222 03:05:46.660015    2168 plugin_credentials.cc:79] validate_metadata_from_plugin: INTERNAL:Illegal header value
-E1222 03:05:46.660056    2168 plugin_credentials.cc:82] Plugin added invalid metadata value.
-E1222 03:05:52.633896    2168 plugin_credentials.cc:79] validate_metadata_from_plugin: INTERNAL:Illegal header value
-E1222 03:05:52.633936    2168 plugin_credentials.cc:82] Plugin added invalid metadata value.
-E1222 03:05:52.819686    2168 plugin_credentials.cc:79] validate_metadata_from_plugin: INTERNAL:Illegal header value
-E1222 03:05:52.819703    2168 plugin_credentials.cc:82] Plugin added invalid metadata value.
-E1222 03:05:56.948397    2168 plugin_credentials.cc:79] validate_metadata_from_plugin: INTERNAL:Illegal header value
-E1222 03:05:56.948436    2168 plugin_credentials.cc:82] Plugin added invalid metadata value.
-E1222 03:06:02.364564    2168 plugin_credentials.cc:79] validate_metadata_from_plugin: INTERNAL:Illegal header value
-E1222 03:06:02.364617    2168 plugin_credentials.cc:82] Plugin added invalid metadata value.
-E1222 03:06:08.373461    2168 plugin_credentials.cc:79] validate_metadata_from_plugin: INTERNAL:Illegal header value
-E1222 03:06:08.373502    2168 plugin_credentials.cc:82] Plugin added invalid metadata value.
-E1222 03:06:10.126735    2168 plugin_credentials.cc:79] validate_metadata_from_plugin: INTERNAL:Illegal header value
-E1222 03:06:10.126793    2168 plugin_credentials.cc:82] Plugin added invalid metadata value.
-E1222 03:06:12.288213    2168 plugin_credentials.cc:79] validate_metadata_from_plugin: INTERNAL:Illegal header value
-E1222 03:06:12.288251    2168 plugin_credentials.cc:82] Plugin added invalid metadata value.
-E1222 03:06:12.831300    2168 plugin_credentials.cc:79] validate_metadata_from_plugin: INTERNAL:Illegal header value
-E1222 03:06:12.831341    2168 plugin_credentials.cc:82] Plugin added invalid metadata value.
-E1222 03:06:18.041429    2168 plugin_credentials.cc:79] validate_metadata_from_plugin: INTERNAL:Illegal header value
-E1222 03:06:18.041471    2168 plugin_credentials.cc:82] Plugin added invalid metadata value.
-E1222 03:06:18.381855    2168 plugin_credentials.cc:79] validate_metadata_from_plugin: INTERNAL:Illegal header value
-E1222 03:06:18.381896    2168 plugin_credentials.cc:82] Plugin added invalid metadata value.
-E1222 03:06:23.178636    2168 plugin_credentials.cc:79] validate_metadata_from_plugin: INTERNAL:Illegal header value
-E1222 03:06:23.178676    2168 plugin_credentials.cc:82] Plugin added invalid metadata value.
-E1222 03:06:29.180716    2168 plugin_credentials.cc:79] validate_metadata_from_plugin: INTERNAL:Illegal header value
-E1222 03:06:29.180756    2168 plugin_credentials.cc:82] Plugin added invalid metadata value.
-E1222 03:06:29.219728    2168 plugin_credentials.cc:79] validate_metadata_from_plugin: INTERNAL:Illegal header value
-E1222 03:06:29.219790    2168 plugin_credentials.cc:82] Plugin added invalid metadata value.
-E1222 03:06:37.517490    2168 plugin_credentials.cc:79] validate_metadata_from_plugin: INTERNAL:Illegal header value
-E1222 03:06:37.517530    2168 plugin_credentials.cc:82] Plugin added invalid metadata value.
-E1222 03:06:38.822347    2168 plugin_credentials.cc:79] validate_metadata_from_plugin: INTERNAL:Illegal header value
-E1222 03:06:38.822387    2168 plugin_credentials.cc:82] Plugin added invalid metadata value.
-E1222 03:06:43.971197    2168 plugin_credentials.cc:79] validate_metadata_from_plugin: INTERNAL:Illegal header value
-E1222 03:06:43.971241    2168 plugin_credentials.cc:82] Plugin added invalid metadata value.
-E1222 03:06:52.502199    2168 plugin_credentials.cc:79] validate_metadata_from_plugin: INTERNAL:Illegal header value
-E1222 03:06:52.502243    2168 plugin_credentials.cc:82] Plugin added invalid metadata value.
-E1222 03:06:54.455179    2168 plugin_credentials.cc:79] validate_metadata_from_plugin: INTERNAL:Illegal header value
-E1222 03:06:54.455220    2168 plugin_credentials.cc:82] Plugin added invalid metadata value.
-E1222 03:06:55.870077    2168 plugin_credentials.cc:79] validate_metadata_from_plugin: INTERNAL:Illegal header value
-E1222 03:06:55.870117    2168 plugin_credentials.cc:82] Plugin added invalid metadata value.
-E1222 03:07:00.050510    2168 plugin_credentials.cc:79] validate_metadata_from_plugin: INTERNAL:Illegal header value
-E1222 03:07:00.050552    2168 plugin_credentials.cc:82] Plugin added invalid metadata value.
-E1222 03:07:04.958588    2170 plugin_credentials.cc:79] validate_metadata_from_plugin: INTERNAL:Illegal header value
-E1222 03:07:04.958632    2170 plugin_credentials.cc:82] Plugin added invalid metadata value.
-E1222 03:07:11.849279    2168 plugin_credentials.cc:79] validate_metadata_from_plugin: INTERNAL:Illegal header value
-E1222 03:07:11.849321    2168 plugin_credentials.cc:82] Plugin added invalid metadata value.
-E1222 03:07:13.803586    2168 plugin_credentials.cc:79] validate_metadata_from_plugin: INTERNAL:Illegal header value
-E1222 03:07:13.803627    2168 plugin_credentials.cc:82] Plugin added invalid metadata value.
-E1222 03:07:14.429065    2168 plugin_credentials.cc:79] validate_metadata_from_plugin: INTERNAL:Illegal header value
-E1222 03:07:14.429102    2168 plugin_credentials.cc:82] Plugin added invalid metadata value.
-E1222 03:07:20.781158    2168 plugin_credentials.cc:79] validate_metadata_from_plugin: INTERNAL:Illegal header value
-E1222 03:07:20.781202    2168 plugin_credentials.cc:82] Plugin added invalid metadata value.
-E1222 03:07:30.635950    2168 plugin_credentials.cc:79] validate_metadata_from_plugin: INTERNAL:Illegal header value
-E1222 03:07:30.635977    2168 plugin_credentials.cc:82] Plugin added invalid metadata value.
-E1222 03:07:36.045265    2168 plugin_credentials.cc:79] validate_metadata_from_plugin: INTERNAL:Illegal header value
-E1222 03:07:36.045305    2168 plugin_credentials.cc:82] Plugin added invalid metadata value.
-E1222 03:07:45.684732    2168 plugin_credentials.cc:79] validate_metadata_from_plugin: INTERNAL:Illegal header value
-E1222 03:07:45.684792    2168 plugin_credentials.cc:82] Plugin added invalid metadata value.
-E1222 03:07:45.741180    2168 plugin_credentials.cc:79] validate_metadata_from_plugin: INTERNAL:Illegal header value
-E1222 03:07:45.741218    2168 plugin_credentials.cc:82] Plugin added invalid metadata value.
-E1222 03:07:51.846558    2168 plugin_credentials.cc:79] validate_metadata_from_plugin: INTERNAL:Illegal header value
-E1222 03:07:51.846602    2168 plugin_credentials.cc:82] Plugin added invalid metadata value.
-E1222 03:07:59.057530    2168 plugin_credentials.cc:79] validate_metadata_from_plugin: INTERNAL:Illegal header value
-E1222 03:07:59.057573    2168 plugin_credentials.cc:82] Plugin added invalid metadata value.
-E1222 03:07:59.508404    2168 plugin_credentials.cc:79] validate_metadata_from_plugin: INTERNAL:Illegal header value
-E1222 03:07:59.508445    2168 plugin_credentials.cc:82] Plugin added invalid metadata value.
-E1222 03:08:02.668876    2168 plugin_credentials.cc:79] validate_metadata_from_plugin: INTERNAL:Illegal header value
-E1222 03:08:02.668918    2168 plugin_credentials.cc:82] Plugin added invalid metadata value.
-E1222 03:08:06.525702    2168 plugin_credentials.cc:79] validate_metadata_from_plugin: INTERNAL:Illegal header value
-E1222 03:08:06.525742    2168 plugin_credentials.cc:82] Plugin added invalid metadata value.
-E1222 03:08:11.701615    2168 plugin_credentials.cc:79] validate_metadata_from_plugin: INTERNAL:Illegal header value
-E1222 03:08:11.701657    2168 plugin_credentials.cc:82] Plugin added invalid metadata value.
-E1222 03:08:16.044663    2168 plugin_credentials.cc:79] validate_metadata_from_plugin: INTERNAL:Illegal header value
-E1222 03:08:16.044705    2168 plugin_credentials.cc:82] Plugin added invalid metadata value.
-E1222 03:08:23.089498    2168 plugin_credentials.cc:79] validate_metadata_from_plugin: INTERNAL:Illegal header value
-E1222 03:08:23.089538    2168 plugin_credentials.cc:82] Plugin added invalid metadata value.
-E1222 03:08:29.533056    2168 plugin_credentials.cc:79] validate_metadata_from_plugin: INTERNAL:Illegal header value
-E1222 03:08:29.533099    2168 plugin_credentials.cc:82] Plugin added invalid metadata value.
-E1222 03:08:32.263074    2168 plugin_credentials.cc:79] validate_metadata_from_plugin: INTERNAL:Illegal header value
-E1222 03:08:32.263112    2168 plugin_credentials.cc:82] Plugin added invalid metadata value.
-E1222 03:08:32.558306    2168 plugin_credentials.cc:79] validate_metadata_from_plugin: INTERNAL:Illegal header value
-E1222 03:08:32.558343    2168 plugin_credentials.cc:82] Plugin added invalid metadata value.
-E1222 03:08:37.268788    2168 plugin_credentials.cc:79] validate_metadata_from_plugin: INTERNAL:Illegal header value
-E1222 03:08:37.268829    2168 plugin_credentials.cc:82] Plugin added invalid metadata value.
-E1222 03:08:43.549654    2168 plugin_credentials.cc:79] validate_metadata_from_plugin: INTERNAL:Illegal header value
-E1222 03:08:43.549693    2168 plugin_credentials.cc:82] Plugin added invalid metadata value.
-E1222 03:08:43.848906    2168 plugin_credentials.cc:79] validate_metadata_from_plugin: INTERNAL:Illegal header value
-E1222 03:08:43.848954    2168 plugin_credentials.cc:82] Plugin added invalid metadata value.
-E1222 03:08:50.331882    2168 plugin_credentials.cc:79] validate_metadata_from_plugin: INTERNAL:Illegal header value
-E1222 03:08:50.331919    2168 plugin_credentials.cc:82] Plugin added invalid metadata value.
-[598.3초] ✗ Gemini API 오류: Timeout of 600.0s exceeded, last exception: 503 Illegal metadata
-[598.3초] Traceback (most recent call last):
+[0.7초] ✓ google.generativeai 로드 성공
+[0.7초] Gemini API 설정 완료, 연결 테스트 시도...
+E1223 01:56:19.539507    2360 plugin_credentials.cc:79] validate_metadata_from_plugin: INTERNAL:Illegal header value
+E1223 01:56:19.539543    2360 plugin_credentials.cc:82] Plugin added invalid metadata value.
+E1223 01:56:19.904028    2357 plugin_credentials.cc:79] validate_metadata_from_plugin: INTERNAL:Illegal header value
+E1223 01:56:19.904049    2357 plugin_credentials.cc:82] Plugin added invalid metadata value.
+E1223 01:56:20.180079    2357 plugin_credentials.cc:79] validate_metadata_from_plugin: INTERNAL:Illegal header value
+E1223 01:56:20.180100    2357 plugin_credentials.cc:82] Plugin added invalid metadata value.
+E1223 01:56:21.388138    2357 plugin_credentials.cc:79] validate_metadata_from_plugin: INTERNAL:Illegal header value
+E1223 01:56:21.388176    2357 plugin_credentials.cc:82] Plugin added invalid metadata value.
+E1223 01:56:21.646608    2357 plugin_credentials.cc:79] validate_metadata_from_plugin: INTERNAL:Illegal header value
+E1223 01:56:21.646637    2357 plugin_credentials.cc:82] Plugin added invalid metadata value.
+E1223 01:56:24.045534    2357 plugin_credentials.cc:79] validate_metadata_from_plugin: INTERNAL:Illegal header value
+E1223 01:56:24.045578    2357 plugin_credentials.cc:82] Plugin added invalid metadata value.
+E1223 01:56:25.401871    2357 plugin_credentials.cc:79] validate_metadata_from_plugin: INTERNAL:Illegal header value
+E1223 01:56:25.401915    2357 plugin_credentials.cc:82] Plugin added invalid metadata value.
+E1223 01:56:26.306991    2357 plugin_credentials.cc:79] validate_metadata_from_plugin: INTERNAL:Illegal header value
+E1223 01:56:26.307025    2357 plugin_credentials.cc:82] Plugin added invalid metadata value.
+E1223 01:56:30.891119    2357 plugin_credentials.cc:79] validate_metadata_from_plugin: INTERNAL:Illegal header value
+E1223 01:56:30.891156    2357 plugin_credentials.cc:82] Plugin added invalid metadata value.
+E1223 01:56:38.474153    2357 plugin_credentials.cc:79] validate_metadata_from_plugin: INTERNAL:Illegal header value
+E1223 01:56:38.474196    2357 plugin_credentials.cc:82] Plugin added invalid metadata value.
+E1223 01:56:45.997879    2357 plugin_credentials.cc:79] validate_metadata_from_plugin: INTERNAL:Illegal header value
+E1223 01:56:45.997912    2357 plugin_credentials.cc:82] Plugin added invalid metadata value.
+E1223 01:56:54.281489    2357 plugin_credentials.cc:79] validate_metadata_from_plugin: INTERNAL:Illegal header value
+E1223 01:56:54.281528    2357 plugin_credentials.cc:82] Plugin added invalid metadata value.
+E1223 01:57:00.392399    2357 plugin_credentials.cc:79] validate_metadata_from_plugin: INTERNAL:Illegal header value
+E1223 01:57:00.392442    2357 plugin_credentials.cc:82] Plugin added invalid metadata value.
+E1223 01:57:05.851190    2357 plugin_credentials.cc:79] validate_metadata_from_plugin: INTERNAL:Illegal header value
+E1223 01:57:05.851238    2357 plugin_credentials.cc:82] Plugin added invalid metadata value.
+E1223 01:57:10.325470    2357 plugin_credentials.cc:79] validate_metadata_from_plugin: INTERNAL:Illegal header value
+E1223 01:57:10.325509    2357 plugin_credentials.cc:82] Plugin added invalid metadata value.
+E1223 01:57:17.203230    2357 plugin_credentials.cc:79] validate_metadata_from_plugin: INTERNAL:Illegal header value
+E1223 01:57:17.203269    2357 plugin_credentials.cc:82] Plugin added invalid metadata value.
+E1223 01:57:21.906835    2357 plugin_credentials.cc:79] validate_metadata_from_plugin: INTERNAL:Illegal header value
+E1223 01:57:21.906878    2357 plugin_credentials.cc:82] Plugin added invalid metadata value.
+E1223 01:57:26.270905    2357 plugin_credentials.cc:79] validate_metadata_from_plugin: INTERNAL:Illegal header value
+E1223 01:57:26.270934    2357 plugin_credentials.cc:82] Plugin added invalid metadata value.
+E1223 01:57:31.338444    2357 plugin_credentials.cc:79] validate_metadata_from_plugin: INTERNAL:Illegal header value
+E1223 01:57:31.338481    2357 plugin_credentials.cc:82] Plugin added invalid metadata value.
+E1223 01:57:39.747500    2357 plugin_credentials.cc:79] validate_metadata_from_plugin: INTERNAL:Illegal header value
+E1223 01:57:39.747537    2357 plugin_credentials.cc:82] Plugin added invalid metadata value.
+E1223 01:57:47.071105    2357 plugin_credentials.cc:79] validate_metadata_from_plugin: INTERNAL:Illegal header value
+E1223 01:57:47.071139    2357 plugin_credentials.cc:82] Plugin added invalid metadata value.
+E1223 01:57:54.550169    2357 plugin_credentials.cc:79] validate_metadata_from_plugin: INTERNAL:Illegal header value
+E1223 01:57:54.550206    2357 plugin_credentials.cc:82] Plugin added invalid metadata value.
+E1223 01:57:55.328102    2357 plugin_credentials.cc:79] validate_metadata_from_plugin: INTERNAL:Illegal header value
+E1223 01:57:55.328124    2357 plugin_credentials.cc:82] Plugin added invalid metadata value.
+E1223 01:58:03.338855    2357 plugin_credentials.cc:79] validate_metadata_from_plugin: INTERNAL:Illegal header value
+E1223 01:58:03.338897    2357 plugin_credentials.cc:82] Plugin added invalid metadata value.
+E1223 01:58:10.153899    2357 plugin_credentials.cc:79] validate_metadata_from_plugin: INTERNAL:Illegal header value
+E1223 01:58:10.153943    2357 plugin_credentials.cc:82] Plugin added invalid metadata value.
+E1223 01:58:19.838794    2357 plugin_credentials.cc:79] validate_metadata_from_plugin: INTERNAL:Illegal header value
+E1223 01:58:19.838828    2357 plugin_credentials.cc:82] Plugin added invalid metadata value.
+E1223 01:58:26.198348    2357 plugin_credentials.cc:79] validate_metadata_from_plugin: INTERNAL:Illegal header value
+E1223 01:58:26.198384    2357 plugin_credentials.cc:82] Plugin added invalid metadata value.
+E1223 01:58:28.108977    2357 plugin_credentials.cc:79] validate_metadata_from_plugin: INTERNAL:Illegal header value
+E1223 01:58:28.109020    2357 plugin_credentials.cc:82] Plugin added invalid metadata value.
+E1223 01:58:34.420723    2357 plugin_credentials.cc:79] validate_metadata_from_plugin: INTERNAL:Illegal header value
+E1223 01:58:34.420762    2357 plugin_credentials.cc:82] Plugin added invalid metadata value.
+E1223 01:58:38.728923    2357 plugin_credentials.cc:79] validate_metadata_from_plugin: INTERNAL:Illegal header value
+E1223 01:58:38.728965    2357 plugin_credentials.cc:82] Plugin added invalid metadata value.
+E1223 01:58:48.639201    2357 plugin_credentials.cc:79] validate_metadata_from_plugin: INTERNAL:Illegal header value
+E1223 01:58:48.639244    2357 plugin_credentials.cc:82] Plugin added invalid metadata value.
+E1223 01:58:56.466905    2357 plugin_credentials.cc:79] validate_metadata_from_plugin: INTERNAL:Illegal header value
+E1223 01:58:56.466941    2357 plugin_credentials.cc:82] Plugin added invalid metadata value.
+E1223 01:59:03.221108    2357 plugin_credentials.cc:79] validate_metadata_from_plugin: INTERNAL:Illegal header value
+E1223 01:59:03.221152    2357 plugin_credentials.cc:82] Plugin added invalid metadata value.
+E1223 01:59:08.658464    2357 plugin_credentials.cc:79] validate_metadata_from_plugin: INTERNAL:Illegal header value
+E1223 01:59:08.658500    2357 plugin_credentials.cc:82] Plugin added invalid metadata value.
+E1223 01:59:12.181537    2357 plugin_credentials.cc:79] validate_metadata_from_plugin: INTERNAL:Illegal header value
+E1223 01:59:12.181579    2357 plugin_credentials.cc:82] Plugin added invalid metadata value.
+E1223 01:59:18.047618    2357 plugin_credentials.cc:79] validate_metadata_from_plugin: INTERNAL:Illegal header value
+E1223 01:59:18.047655    2357 plugin_credentials.cc:82] Plugin added invalid metadata value.
+E1223 01:59:22.855697    2357 plugin_credentials.cc:79] validate_metadata_from_plugin: INTERNAL:Illegal header value
+E1223 01:59:22.855734    2357 plugin_credentials.cc:82] Plugin added invalid metadata value.
+E1223 01:59:28.646924    2357 plugin_credentials.cc:79] validate_metadata_from_plugin: INTERNAL:Illegal header value
+E1223 01:59:28.646961    2357 plugin_credentials.cc:82] Plugin added invalid metadata value.
+E1223 01:59:37.560685    2357 plugin_credentials.cc:79] validate_metadata_from_plugin: INTERNAL:Illegal header value
+E1223 01:59:37.560727    2357 plugin_credentials.cc:82] Plugin added invalid metadata value.
+E1223 01:59:39.036551    2357 plugin_credentials.cc:79] validate_metadata_from_plugin: INTERNAL:Illegal header value
+E1223 01:59:39.036592    2357 plugin_credentials.cc:82] Plugin added invalid metadata value.
+E1223 01:59:48.981430    2357 plugin_credentials.cc:79] validate_metadata_from_plugin: INTERNAL:Illegal header value
+E1223 01:59:48.981463    2357 plugin_credentials.cc:82] Plugin added invalid metadata value.
+E1223 01:59:55.579733    2357 plugin_credentials.cc:79] validate_metadata_from_plugin: INTERNAL:Illegal header value
+E1223 01:59:55.579770    2357 plugin_credentials.cc:82] Plugin added invalid metadata value.
+E1223 01:59:59.459547    2357 plugin_credentials.cc:79] validate_metadata_from_plugin: INTERNAL:Illegal header value
+E1223 01:59:59.459573    2357 plugin_credentials.cc:82] Plugin added invalid metadata value.
+E1223 02:00:02.887010    2357 plugin_credentials.cc:79] validate_metadata_from_plugin: INTERNAL:Illegal header value
+E1223 02:00:02.887045    2357 plugin_credentials.cc:82] Plugin added invalid metadata value.
+E1223 02:00:07.849423    2357 plugin_credentials.cc:79] validate_metadata_from_plugin: INTERNAL:Illegal header value
+E1223 02:00:07.849456    2357 plugin_credentials.cc:82] Plugin added invalid metadata value.
+E1223 02:00:14.113459    2357 plugin_credentials.cc:79] validate_metadata_from_plugin: INTERNAL:Illegal header value
+E1223 02:00:14.113498    2357 plugin_credentials.cc:82] Plugin added invalid metadata value.
+E1223 02:00:19.172028    2357 plugin_credentials.cc:79] validate_metadata_from_plugin: INTERNAL:Illegal header value
+E1223 02:00:19.172055    2357 plugin_credentials.cc:82] Plugin added invalid metadata value.
+E1223 02:00:26.310801    2359 plugin_credentials.cc:79] validate_metadata_from_plugin: INTERNAL:Illegal header value
+E1223 02:00:26.310845    2359 plugin_credentials.cc:82] Plugin added invalid metadata value.
+E1223 02:00:36.097231    2357 plugin_credentials.cc:79] validate_metadata_from_plugin: INTERNAL:Illegal header value
+E1223 02:00:36.097259    2357 plugin_credentials.cc:82] Plugin added invalid metadata value.
+E1223 02:00:45.742979    2357 plugin_credentials.cc:79] validate_metadata_from_plugin: INTERNAL:Illegal header value
+E1223 02:00:45.743024    2357 plugin_credentials.cc:82] Plugin added invalid metadata value.
+E1223 02:00:53.705105    2357 plugin_credentials.cc:79] validate_metadata_from_plugin: INTERNAL:Illegal header value
+E1223 02:00:53.705143    2357 plugin_credentials.cc:82] Plugin added invalid metadata value.
+E1223 02:00:56.629716    2357 plugin_credentials.cc:79] validate_metadata_from_plugin: INTERNAL:Illegal header value
+E1223 02:00:56.629748    2357 plugin_credentials.cc:82] Plugin added invalid metadata value.
+E1223 02:00:58.616913    2357 plugin_credentials.cc:79] validate_metadata_from_plugin: INTERNAL:Illegal header value
+E1223 02:00:58.616969    2357 plugin_credentials.cc:82] Plugin added invalid metadata value.
+E1223 02:01:01.949558    2357 plugin_credentials.cc:79] validate_metadata_from_plugin: INTERNAL:Illegal header value
+E1223 02:01:01.949596    2357 plugin_credentials.cc:82] Plugin added invalid metadata value.
+E1223 02:01:11.747688    2357 plugin_credentials.cc:79] validate_metadata_from_plugin: INTERNAL:Illegal header value
+E1223 02:01:11.747723    2357 plugin_credentials.cc:82] Plugin added invalid metadata value.
+E1223 02:01:12.443761    2357 plugin_credentials.cc:79] validate_metadata_from_plugin: INTERNAL:Illegal header value
+E1223 02:01:12.443805    2357 plugin_credentials.cc:82] Plugin added invalid metadata value.
+E1223 02:01:12.713105    2357 plugin_credentials.cc:79] validate_metadata_from_plugin: INTERNAL:Illegal header value
+E1223 02:01:12.713139    2357 plugin_credentials.cc:82] Plugin added invalid metadata value.
+E1223 02:01:18.239705    2357 plugin_credentials.cc:79] validate_metadata_from_plugin: INTERNAL:Illegal header value
+E1223 02:01:18.239751    2357 plugin_credentials.cc:82] Plugin added invalid metadata value.
+E1223 02:01:24.098679    2357 plugin_credentials.cc:79] validate_metadata_from_plugin: INTERNAL:Illegal header value
+E1223 02:01:24.098716    2357 plugin_credentials.cc:82] Plugin added invalid metadata value.
+E1223 02:01:33.578501    2357 plugin_credentials.cc:79] validate_metadata_from_plugin: INTERNAL:Illegal header value
+E1223 02:01:33.578535    2357 plugin_credentials.cc:82] Plugin added invalid metadata value.
+E1223 02:01:39.673049    2357 plugin_credentials.cc:79] validate_metadata_from_plugin: INTERNAL:Illegal header value
+E1223 02:01:39.673088    2357 plugin_credentials.cc:82] Plugin added invalid metadata value.
+E1223 02:01:46.084661    2357 plugin_credentials.cc:79] validate_metadata_from_plugin: INTERNAL:Illegal header value
+E1223 02:01:46.084689    2357 plugin_credentials.cc:82] Plugin added invalid metadata value.
+E1223 02:01:53.517523    2357 plugin_credentials.cc:79] validate_metadata_from_plugin: INTERNAL:Illegal header value
+E1223 02:01:53.517559    2357 plugin_credentials.cc:82] Plugin added invalid metadata value.
+E1223 02:02:03.325240    2357 plugin_credentials.cc:79] validate_metadata_from_plugin: INTERNAL:Illegal header value
+E1223 02:02:03.325285    2357 plugin_credentials.cc:82] Plugin added invalid metadata value.
+E1223 02:02:07.323118    2357 plugin_credentials.cc:79] validate_metadata_from_plugin: INTERNAL:Illegal header value
+E1223 02:02:07.323160    2357 plugin_credentials.cc:82] Plugin added invalid metadata value.
+E1223 02:02:12.187007    2357 plugin_credentials.cc:79] validate_metadata_from_plugin: INTERNAL:Illegal header value
+E1223 02:02:12.187047    2357 plugin_credentials.cc:82] Plugin added invalid metadata value.
+E1223 02:02:18.953810    2357 plugin_credentials.cc:79] validate_metadata_from_plugin: INTERNAL:Illegal header value
+E1223 02:02:18.953843    2357 plugin_credentials.cc:82] Plugin added invalid metadata value.
+E1223 02:02:28.198592    2357 plugin_credentials.cc:79] validate_metadata_from_plugin: INTERNAL:Illegal header value
+E1223 02:02:28.198629    2357 plugin_credentials.cc:82] Plugin added invalid metadata value.
+E1223 02:02:31.341204    2357 plugin_credentials.cc:79] validate_metadata_from_plugin: INTERNAL:Illegal header value
+E1223 02:02:31.341245    2357 plugin_credentials.cc:82] Plugin added invalid metadata value.
+E1223 02:02:32.632521    2357 plugin_credentials.cc:79] validate_metadata_from_plugin: INTERNAL:Illegal header value
+E1223 02:02:32.632558    2357 plugin_credentials.cc:82] Plugin added invalid metadata value.
+E1223 02:02:40.395364    2357 plugin_credentials.cc:79] validate_metadata_from_plugin: INTERNAL:Illegal header value
+E1223 02:02:40.395403    2357 plugin_credentials.cc:82] Plugin added invalid metadata value.
+E1223 02:02:48.990730    2357 plugin_credentials.cc:79] validate_metadata_from_plugin: INTERNAL:Illegal header value
+E1223 02:02:48.990766    2357 plugin_credentials.cc:82] Plugin added invalid metadata value.
+E1223 02:02:52.896334    2357 plugin_credentials.cc:79] validate_metadata_from_plugin: INTERNAL:Illegal header value
+E1223 02:02:52.896370    2357 plugin_credentials.cc:82] Plugin added invalid metadata value.
+E1223 02:02:56.120158    2357 plugin_credentials.cc:79] validate_metadata_from_plugin: INTERNAL:Illegal header value
+E1223 02:02:56.120193    2357 plugin_credentials.cc:82] Plugin added invalid metadata value.
+E1223 02:03:04.361785    2357 plugin_credentials.cc:79] validate_metadata_from_plugin: INTERNAL:Illegal header value
+E1223 02:03:04.361813    2357 plugin_credentials.cc:82] Plugin added invalid metadata value.
+E1223 02:03:10.730640    2357 plugin_credentials.cc:79] validate_metadata_from_plugin: INTERNAL:Illegal header value
+E1223 02:03:10.730680    2357 plugin_credentials.cc:82] Plugin added invalid metadata value.
+E1223 02:03:11.434931    2357 plugin_credentials.cc:79] validate_metadata_from_plugin: INTERNAL:Illegal header value
+E1223 02:03:11.434971    2357 plugin_credentials.cc:82] Plugin added invalid metadata value.
+E1223 02:03:18.778697    2357 plugin_credentials.cc:79] validate_metadata_from_plugin: INTERNAL:Illegal header value
+E1223 02:03:18.778736    2357 plugin_credentials.cc:82] Plugin added invalid metadata value.
+E1223 02:03:22.256872    2357 plugin_credentials.cc:79] validate_metadata_from_plugin: INTERNAL:Illegal header value
+E1223 02:03:22.256919    2357 plugin_credentials.cc:82] Plugin added invalid metadata value.
+E1223 02:03:23.498729    2357 plugin_credentials.cc:79] validate_metadata_from_plugin: INTERNAL:Illegal header value
+E1223 02:03:23.498766    2357 plugin_credentials.cc:82] Plugin added invalid metadata value.
+E1223 02:03:23.600581    2357 plugin_credentials.cc:79] validate_metadata_from_plugin: INTERNAL:Illegal header value
+E1223 02:03:23.600619    2357 plugin_credentials.cc:82] Plugin added invalid metadata value.
+E1223 02:03:32.684190    2357 plugin_credentials.cc:79] validate_metadata_from_plugin: INTERNAL:Illegal header value
+E1223 02:03:32.684231    2357 plugin_credentials.cc:82] Plugin added invalid metadata value.
+E1223 02:03:39.650199    2357 plugin_credentials.cc:79] validate_metadata_from_plugin: INTERNAL:Illegal header value
+E1223 02:03:39.650252    2357 plugin_credentials.cc:82] Plugin added invalid metadata value.
+E1223 02:03:44.565868    2357 plugin_credentials.cc:79] validate_metadata_from_plugin: INTERNAL:Illegal header value
+E1223 02:03:44.565906    2357 plugin_credentials.cc:82] Plugin added invalid metadata value.
+E1223 02:03:53.517894    2357 plugin_credentials.cc:79] validate_metadata_from_plugin: INTERNAL:Illegal header value
+E1223 02:03:53.517937    2357 plugin_credentials.cc:82] Plugin added invalid metadata value.
+E1223 02:03:59.386655    2357 plugin_credentials.cc:79] validate_metadata_from_plugin: INTERNAL:Illegal header value
+E1223 02:03:59.386698    2357 plugin_credentials.cc:82] Plugin added invalid metadata value.
+E1223 02:04:07.639255    2357 plugin_credentials.cc:79] validate_metadata_from_plugin: INTERNAL:Illegal header value
+E1223 02:04:07.639311    2357 plugin_credentials.cc:82] Plugin added invalid metadata value.
+E1223 02:04:08.523728    2357 plugin_credentials.cc:79] validate_metadata_from_plugin: INTERNAL:Illegal header value
+E1223 02:04:08.523768    2357 plugin_credentials.cc:82] Plugin added invalid metadata value.
+E1223 02:04:14.248140    2357 plugin_credentials.cc:79] validate_metadata_from_plugin: INTERNAL:Illegal header value
+E1223 02:04:14.248181    2357 plugin_credentials.cc:82] Plugin added invalid metadata value.
+E1223 02:04:22.684080    2357 plugin_credentials.cc:79] validate_metadata_from_plugin: INTERNAL:Illegal header value
+E1223 02:04:22.684125    2357 plugin_credentials.cc:82] Plugin added invalid metadata value.
+E1223 02:04:29.865861    2362 plugin_credentials.cc:79] validate_metadata_from_plugin: INTERNAL:Illegal header value
+E1223 02:04:29.865913    2362 plugin_credentials.cc:82] Plugin added invalid metadata value.
+E1223 02:04:38.049818    2357 plugin_credentials.cc:79] validate_metadata_from_plugin: INTERNAL:Illegal header value
+E1223 02:04:38.049869    2357 plugin_credentials.cc:82] Plugin added invalid metadata value.
+E1223 02:04:47.961619    2357 plugin_credentials.cc:79] validate_metadata_from_plugin: INTERNAL:Illegal header value
+E1223 02:04:47.961668    2357 plugin_credentials.cc:82] Plugin added invalid metadata value.
+E1223 02:04:55.551018    2357 plugin_credentials.cc:79] validate_metadata_from_plugin: INTERNAL:Illegal header value
+E1223 02:04:55.551054    2357 plugin_credentials.cc:82] Plugin added invalid metadata value.
+E1223 02:04:57.557005    2357 plugin_credentials.cc:79] validate_metadata_from_plugin: INTERNAL:Illegal header value
+E1223 02:04:57.557044    2357 plugin_credentials.cc:82] Plugin added invalid metadata value.
+E1223 02:05:01.297853    2357 plugin_credentials.cc:79] validate_metadata_from_plugin: INTERNAL:Illegal header value
+E1223 02:05:01.297895    2357 plugin_credentials.cc:82] Plugin added invalid metadata value.
+E1223 02:05:10.571068    2357 plugin_credentials.cc:79] validate_metadata_from_plugin: INTERNAL:Illegal header value
+E1223 02:05:10.571108    2357 plugin_credentials.cc:82] Plugin added invalid metadata value.
+E1223 02:05:15.090837    2357 plugin_credentials.cc:79] validate_metadata_from_plugin: INTERNAL:Illegal header value
+E1223 02:05:15.090876    2357 plugin_credentials.cc:82] Plugin added invalid metadata value.
+E1223 02:05:22.774323    2357 plugin_credentials.cc:79] validate_metadata_from_plugin: INTERNAL:Illegal header value
+E1223 02:05:22.774364    2357 plugin_credentials.cc:82] Plugin added invalid metadata value.
+E1223 02:05:30.170569    2357 plugin_credentials.cc:79] validate_metadata_from_plugin: INTERNAL:Illegal header value
+E1223 02:05:30.170608    2357 plugin_credentials.cc:82] Plugin added invalid metadata value.
+E1223 02:05:34.357125    2357 plugin_credentials.cc:79] validate_metadata_from_plugin: INTERNAL:Illegal header value
+E1223 02:05:34.357172    2357 plugin_credentials.cc:82] Plugin added invalid metadata value.
+E1223 02:05:42.342777    2357 plugin_credentials.cc:79] validate_metadata_from_plugin: INTERNAL:Illegal header value
+E1223 02:05:42.342816    2357 plugin_credentials.cc:82] Plugin added invalid metadata value.
+E1223 02:05:45.160484    2357 plugin_credentials.cc:79] validate_metadata_from_plugin: INTERNAL:Illegal header value
+E1223 02:05:45.160529    2357 plugin_credentials.cc:82] Plugin added invalid metadata value.
+E1223 02:05:53.024091    2357 plugin_credentials.cc:79] validate_metadata_from_plugin: INTERNAL:Illegal header value
+E1223 02:05:53.024136    2357 plugin_credentials.cc:82] Plugin added invalid metadata value.
+E1223 02:06:01.087301    2357 plugin_credentials.cc:79] validate_metadata_from_plugin: INTERNAL:Illegal header value
+E1223 02:06:01.087340    2357 plugin_credentials.cc:82] Plugin added invalid metadata value.
+E1223 02:06:04.862959    2357 plugin_credentials.cc:79] validate_metadata_from_plugin: INTERNAL:Illegal header value
+E1223 02:06:04.862997    2357 plugin_credentials.cc:82] Plugin added invalid metadata value.
+E1223 02:06:05.751875    2357 plugin_credentials.cc:79] validate_metadata_from_plugin: INTERNAL:Illegal header value
+E1223 02:06:05.751912    2357 plugin_credentials.cc:82] Plugin added invalid metadata value.
+E1223 02:06:12.221770    2357 plugin_credentials.cc:79] validate_metadata_from_plugin: INTERNAL:Illegal header value
+E1223 02:06:12.221817    2357 plugin_credentials.cc:82] Plugin added invalid metadata value.
+E1223 02:06:18.801247    2357 plugin_credentials.cc:79] validate_metadata_from_plugin: INTERNAL:Illegal header value
+E1223 02:06:18.801304    2357 plugin_credentials.cc:82] Plugin added invalid metadata value.
+[600.0초] ✗ Gemini API 오류: Timeout of 600.0s exceeded, last exception: 503 Illegal metadata
+[600.0초] Traceback (most recent call last):
   File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/google/api_core/grpc_helpers.py", line 55, in error_remapped_callable
     return callable_(*args, **kwargs)
            ^^^^^^^^^^^^^^^^^^^^^^^^^^
@@ -350,7 +304,7 @@ Traceback (most recent call last):
     raise final_exc from source_exc
 google.api_core.exceptions.RetryError: Timeout of 600.0s exceeded, last exception: 503 Illegal metadata
 
-[598.3초] RSS 피드 테스트...
-[598.6초] ✓ RSS 피드 접근 가능: 상태 코드=402
-[598.7초] ✓ RSS 피드 파싱 성공: 0개 항목 발견
-[598.7초] 스크립트 실행 완료!
+[600.0초] RSS 피드 테스트...
+[600.2초] ✓ RSS 피드 접근 가능: 상태 코드=402
+[600.2초] ✓ RSS 피드 파싱 성공: 0개 항목 발견
+[600.2초] 스크립트 실행 완료!
